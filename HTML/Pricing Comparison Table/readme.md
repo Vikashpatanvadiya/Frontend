@@ -1,0 +1,1 @@
+This Project Contains The A Web Page Of Price Comparision table made with HTML ans CSS and if You Want to Run Just Simply locate you project in terminal and write open inde.html or just open the html file in browser
