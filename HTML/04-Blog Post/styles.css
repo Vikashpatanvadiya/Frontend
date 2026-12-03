@@ -1,0 +1,60 @@
+.heading_1
+{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+}
+
+.navbar
+{
+    display: flex;
+    list-style: none;
+    color: black;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    width: fit-content;
+
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;    
+}
+
+.heading_2 , .heading_3
+{
+    font-size: 30px;
+}
+
+.content_2
+{
+    font-size: 20px;
+}
+.lists
+{
+    font-size: 20px;
+}
+
+.image{
+    width:fit-content;
+    text-align: center;
+}
+
+.quote
+{
+    font-size: 20px;
+    
+}
+
+blockquote {
+    margin-left: 0;
+}
+
+.box
+{
+    border: 2px solid black;
+    padding: 20px;
+    width: 300px;
+    margin: 20px;
+}
