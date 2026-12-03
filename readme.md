@@ -6,3 +6,5 @@ Solution : https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/01-Singl
 Solution : https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/02-Basic_HTML_Website
 3. Price Comparison Table : https://roadmap.sh/projects/pricing-comparison-table 
 Solution:https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/Pricing%20Comparison%20Table
+4. Blog Page : https://roadmap.sh/projects/blog-post-page
+Solution :https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/04-Blog%20Post
