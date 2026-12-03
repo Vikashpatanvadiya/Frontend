@@ -4,3 +4,5 @@ HTML Projects :
 Solution : https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/01-Single-CV
 2. Basic HTML Webiste : https://roadmap.sh/projects/basic-html-website
 Solution : https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/02-Basic_HTML_Website
+3. Price Comparison Table : https://roadmap.sh/projects/pricing-comparison-table 
+Solution:https://github.com/Vikashpatanvadiya/Frontend/tree/main/HTML/Pricing%20Comparison%20Table
