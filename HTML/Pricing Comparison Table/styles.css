@@ -1,0 +1,38 @@
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+}
+
+.header{
+    font-size:25px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: flex-start;
+    gap:30px;
+    width: fit-content;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color:black;
+
+}
+
+.navbar a{
+    text-decoration: none;
+     color:black;
+}
+
+table{
+    text-align: center;
+    width: 50%;
+}
+
+th , td {
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
